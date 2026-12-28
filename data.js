@@ -1,66 +1,50 @@
-// ============================================================================
-// vfuvz Resource Hub — Single Source of Truth
-// Edit this file to update videos, Discord channels, quick queries, and FAQs.
-// ============================================================================
+// vfuvz site data. Edit this file to add videos, update links, or adjust FAQ items.
 
 window.HUB_DATA = {
   site: {
     brand: "vfuvz",
-    tagline: "Battle Cats & PvZ Hub",
-    headline: "Find the right guide in seconds.",
-    subheadline:
-      "Search up-to-date Battle Cats guides, check the 2027 Ban Limits & Safety sheet, browse entertainment videos, or jump into Discord for support.",
+    subtitle: "Updated guides for The Battle Cats and Plants vs. Zombies, 2027 ban limit notes, and Discord support.",
+    iconSrc: "assets/momoco-icon.gif",
     channelUrl: "https://www.youtube.com/@vfuvz",
     discordInviteUrl: "https://discord.gg/hUTHXD7qBw",
-    discordLabel: "Join the vfuvz Discord",
-    discordServerNote:
-      "Dedicated support, troubleshooting, and community resources. Once inside, check #FAQ for frequently asked questions and #purchases for purchase methods.",
+    discordLabel: "discord.gg/hUTHXD7qBw",
     discordChannels: [
-      { name: "#FAQ", desc: "Frequently asked questions, quick fixes & common answers." },
-      { name: "#purchases", desc: "Available purchase methods and instructions." },
+      { name: "#FAQ", desc: "Frequently asked questions and common fixes." },
+      { name: "#purchases", desc: "Purchase methods and details." },
     ],
-    lastUpdated: "Dec 27, 2026 • 2027 Edition",
+    lastUpdated: "Dec 27, 2026",
   },
 
-  // Quick-click chips below the search bar
   quickQueries: [
     "ban limits",
     "catfood",
     "tickets",
     "seed tracking",
-    "45k catfood",
-    "uberfest",
-    "platinum shards",
+    "pvz 2",
+    "pvz heroes",
+    "45k",
     "collab",
     "backup",
-    "purchases",
   ],
 
-  // Sub-filter pills shown inside the Guides tab
-  guideFilters: [
-    { id: "all", label: "All Guides" },
-    { id: "safety", label: "Ban Limits" },
-    { id: "catfood", label: "Cat Food" },
-    { id: "tickets", label: "Tickets" },
-    { id: "seed-tracking", label: "Seed Tracking" },
+  tabs: [
+    { id: "battle-cats", label: "Battle Cats Guides", isGuide: true },
+    { id: "pvz", label: "PvZ Guides", isGuide: true },
+    { id: "entertainment", label: "Entertainment", isGuide: false },
   ],
 
-  // Primary Guides (each displays a verified green "Up to Date" checkmark)
-  guides: [
+  items: [
+    // Battle Cats Guides
     {
       id: "bc-ban-limits-2027",
+      tab: "battle-cats",
       videoId: "3m_10V4eUmI",
-      title: "The Battle Cats Ban Limits 2027 (iOS, Android & PC Guide)",
-      game: "The Battle Cats",
-      category: "safety",
+      title: "The Battle Cats Ban Limits 2027 (iOS, Android, & PC Guide)",
+      date: "Dec 20, 2026",
+      platforms: "iOS, Android, PC",
       upToDate: true,
-      statusText: "Up to Date",
-      publishedLabel: "Dec 20, 2026",
-      platforms: ["iOS", "Android", "PC"],
-      summary:
-        "Most recent 2027 ban limits guide covering safe caps, high-risk items to avoid, and account safety rules across platforms.",
+      summary: "Latest ban limits covering safe caps, high-risk items to avoid, and account safety checks.",
       url: "https://www.youtube.com/watch?v=3m_10V4eUmI",
-      ctaLabel: "Watch Guide",
       keywords: [
         "ban",
         "ban limits",
@@ -78,23 +62,19 @@ window.HUB_DATA = {
         "hack",
         "rules",
         "high risk",
+        "battle cats",
       ],
-      featured: true,
     },
     {
       id: "bc-seed-tracking-2027",
+      tab: "battle-cats",
       videoId: "udSoc2C7vko",
       title: "How to Seed Track in The Battle Cats (2027 Updated Guide)",
-      game: "The Battle Cats",
-      category: "seed-tracking",
+      date: "Dec 4, 2026",
+      platforms: "iOS, Android, PC",
       upToDate: true,
-      statusText: "Up to Date",
-      publishedLabel: "Dec 4, 2026",
-      platforms: ["iOS", "Android", "PC"],
-      summary:
-        "Updated 2027 walkthrough showing how to find and read your gacha seed to plan rolls around banners and guaranteed Ubers.",
+      summary: "Step-by-step walkthrough for finding and reading your gacha seed to plan banner rolls.",
       url: "https://www.youtube.com/watch?v=udSoc2C7vko",
-      ctaLabel: "Watch Guide",
       keywords: [
         "seed",
         "seed track",
@@ -111,23 +91,19 @@ window.HUB_DATA = {
         "ios",
         "android",
         "pc",
+        "battle cats",
       ],
-      featured: true,
     },
     {
       id: "bc-catfood-latest",
+      tab: "battle-cats",
       videoId: "aOF7YRz23Ps",
       title: "The EASIEST Way to Hack Infinite Catfood in The Battle Cats (iOS, Android, PC)",
-      game: "The Battle Cats",
-      category: "catfood",
+      date: "Sep 26, 2026",
+      platforms: "iOS, Android, PC",
       upToDate: true,
-      statusText: "Up to Date",
-      publishedLabel: "Sep 26, 2026",
-      platforms: ["iOS", "Android", "PC"],
-      summary:
-        "Most recent Cat Food guide with no setup/root required. Check the 45,000 Cat Food safety cap in the Ban Limits FAQ below before modifying.",
+      summary: "No setup or root required. Stay at or below 45,000 Cat Food (see the Ban Limits section below).",
       url: "https://www.youtube.com/watch?v=aOF7YRz23Ps",
-      ctaLabel: "Watch Guide",
       keywords: [
         "catfood",
         "cat food",
@@ -141,24 +117,19 @@ window.HUB_DATA = {
         "android",
         "pc",
         "hack",
-        "latest",
+        "battle cats",
       ],
-      featured: false,
     },
     {
       id: "bc-tickets-latest",
+      tab: "battle-cats",
       videoId: "UcvGa5310c8",
       title: "The EASIEST Way to Hack Infinite Cat Tickets in The Battle Cats (iOS, Android, PC)",
-      game: "The Battle Cats",
-      category: "tickets",
+      date: "Sep 20, 2026",
+      platforms: "iOS, Android, PC",
       upToDate: true,
-      statusText: "Up to Date",
-      publishedLabel: "Sep 20, 2026",
-      platforms: ["iOS", "Android", "PC"],
-      summary:
-        "Most recent Cat Tickets guide (no setup required). Avoid hacking Rare, Platinum, and Legend Tickets directly—use Platinum Shards or Rare Ticket Exchange.",
+      summary: "No setup required. Avoid Rare, Platinum, and Legend Tickets directly; use Plat Shards or Rare Ticket Exchange.",
       url: "https://www.youtube.com/watch?v=UcvGa5310c8",
-      ctaLabel: "Watch Guide",
       keywords: [
         "ticket",
         "tickets",
@@ -175,24 +146,98 @@ window.HUB_DATA = {
         "android",
         "pc",
         "hack",
+        "battle cats",
       ],
-      featured: false,
     },
-  ],
 
-  // Separate Entertainment Tab
-  entertainment: [
+    // PvZ Guides
+    {
+      id: "pvz2-2026",
+      tab: "pvz",
+      videoId: "jGi6y8jG2lQ",
+      title: "How to Hack Plants vs Zombies 2 in 2026 (All Plants, Infinite Gems/Coins, Max Level/Mastery)",
+      date: "Mar 8, 2026",
+      platforms: "Android, PC",
+      upToDate: true,
+      summary: "PvZ 2 guide covering plants, gems, coins, and mastery.",
+      url: "https://www.youtube.com/watch?v=jGi6y8jG2lQ",
+      keywords: [
+        "pvz",
+        "pvz2",
+        "pvz 2",
+        "plants vs zombies",
+        "plants vs zombies 2",
+        "gems",
+        "coins",
+        "plants",
+        "mastery",
+        "max level",
+        "hack",
+        "2026",
+        "android",
+        "pc",
+      ],
+    },
+    {
+      id: "pvzh-cards-2026",
+      tab: "pvz",
+      videoId: "4EVHmGWE-tI",
+      title: "How to Hack All Cards into PVZ Heroes in 2026 (iOS/Android/PC)",
+      date: "May 17, 2026",
+      platforms: "iOS, Android, PC",
+      upToDate: true,
+      summary: "PvZ Heroes guide for unlocking cards across iOS, Android, and PC.",
+      url: "https://www.youtube.com/watch?v=4EVHmGWE-tI",
+      keywords: [
+        "pvz",
+        "pvz heroes",
+        "pvzh",
+        "plants vs zombies heroes",
+        "cards",
+        "all cards",
+        "hack",
+        "2026",
+        "ios",
+        "android",
+        "pc",
+      ],
+    },
+    {
+      id: "pvzh-heroes-2026",
+      tab: "pvz",
+      videoId: "KTsgH_MXPco",
+      title: "How to Hack All Heroes in PvZ Heroes in 2026 (iOS/Android/PC)",
+      date: "Apr 26, 2026",
+      platforms: "iOS, Android, PC",
+      upToDate: true,
+      summary: "PvZ Heroes guide for unlocking all heroes across iOS, Android, and PC.",
+      url: "https://www.youtube.com/watch?v=KTsgH_MXPco",
+      keywords: [
+        "pvz",
+        "pvz heroes",
+        "pvzh",
+        "plants vs zombies heroes",
+        "heroes",
+        "all heroes",
+        "hack",
+        "2026",
+        "ios",
+        "android",
+        "pc",
+      ],
+    },
+
+    // Entertainment
     {
       id: "bc-45k-eternis",
+      tab: "entertainment",
       videoId: "Bm2-Ry25kQ4",
-      title: "I Spent 45,000 Cat Food Trying to Pull Eternis… (Best of the Best)",
-      game: "The Battle Cats",
-      tag: "Summons",
-      publishedLabel: "Dec 27, 2026",
-      summary:
-        "330 Rare Cat Capsule rolls on Best of the Best chasing Eternis the Voyager—all within the 45,000 Cat Food cap.",
+      title: "I Spent 45,000 Cat Food Trying to Pull Eternis... (Best of the Best)",
+      date: "Dec 27, 2026",
+      platforms: "",
+      upToDate: false,
+      summary: "330 Rare Cat Capsule rolls on Best of the Best going for Eternis the Voyager.",
       url: "https://www.youtube.com/watch?v=Bm2-Ry25kQ4",
-      ctaLabel: "Watch Video",
       keywords: [
         "45k",
         "45000",
@@ -212,15 +257,14 @@ window.HUB_DATA = {
     },
     {
       id: "bc-45k-uberfest",
+      tab: "entertainment",
       videoId: "36Jy5JmQyu8",
       title: "I Spent 45,000 Catfood on UBERFEST in The Battle Cats!",
-      game: "The Battle Cats",
-      tag: "Summons",
-      publishedLabel: "Nov 4, 2026",
-      summary:
-        "Spending a full 45,000 Cat Food (330 rolls) on UBERFEST to see how many Ubers and fest exclusives drop.",
+      date: "Nov 4, 2026",
+      platforms: "",
+      upToDate: false,
+      summary: "Spending 45,000 Cat Food (330 rolls) on UBERFEST.",
       url: "https://www.youtube.com/watch?v=36Jy5JmQyu8",
-      ctaLabel: "Watch Video",
       keywords: [
         "45k",
         "45000",
@@ -239,21 +283,12 @@ window.HUB_DATA = {
     },
   ],
 
-  // Structured 2027 Ban Limits & Safety Guide (synced from Discord)
   banLimitsSheet: {
-    title: "The Battle Cats — Ban Limits & Safety Guide (2027)",
-    subtitle: "Important: Check these limits before modifying your save file!",
     highRisk: [
       { label: "Cat Food above 45,000" },
-      {
-        label: "Hacking Rare, Platinum & Legend Tickets",
-        note: "Use Plat Shards or Rare Ticket Exchange instead.",
-      },
+      { label: "Hacking Rare, Platinum & Legend Tickets", note: "Use Plat Shards or Rare Ticket Exchange instead." },
       { label: "Modifying Gold Pass" },
-      {
-        label: "Adding unobtainable / unreleased Cats",
-        note: "e.g., Cheetah Cats & Japanese-exclusive Cats in EN — NOT Collab Units.",
-      },
+      { label: "Adding unobtainable / unreleased Cats", note: "Example: Cheetah Cats & Japanese-exclusive Cats in EN (NOT collab units)." },
       { label: "Adding invalid or unreleased content" },
     ],
     safe: [
@@ -279,74 +314,66 @@ window.HUB_DATA = {
       "Modified saves always carry some risk.",
     ],
     finalWarning:
-      "No limit is 100% BAN-PROOF! Risks may vary depending on game version, platform, and server-side checks. The save editor has nothing to do with these.",
-    motto: ["PLAY SMART 🧠", "MODIFY RESPONSIBLY ✅", "STAY SAFE! ⚠️"],
+      "No limit is 100% ban-proof. Risks may vary depending on game version, platform, and server-side checks. The save editor has nothing to do with these.",
+    motto: "Play smart. Modify responsibly. Stay safe.",
   },
 
-  // Searchable FAQ Accordion
   faqs: [
     {
       id: "faq-catfood-cap",
-      category: "Cat Food",
       question: "What is the safe Cat Food limit in 2027?",
       answer:
-        "Never go above 45,000 Cat Food—going above 45,000 is listed under High-Risk and should be avoided. Using the Slot Machine for Cat Foods is listed as safe.",
-      linkLabel: "Watch Cat Food Guide",
+        "Do not go above 45,000 Cat Food. Going above 45,000 is listed under High-Risk and should be avoided. Using the Slot Machine for Cat Foods is listed as safe.",
+      linkLabel: "Watch catfood guide",
       linkUrl: "https://www.youtube.com/watch?v=aOF7YRz23Ps",
       keywords: ["catfood", "cat food", "45000", "45k", "limit", "max", "slot machine"],
     },
     {
       id: "faq-tickets",
-      category: "Tickets",
       question: "Which tickets are safe vs. high-risk?",
       answer:
-        "Avoid hacking Rare, Platinum, and Legend Tickets directly—use Platinum Shards (up to 99) or the Rare Ticket Exchange instead. Normal, Event, Lucky Capsule, and Lucky Capsule G Tickets are listed as safe up to 999 each.",
-      linkLabel: "Watch Cat Tickets Guide",
+        "Avoid hacking Rare, Platinum, and Legend Tickets directly. Use Platinum Shards (up to 99) or the Rare Ticket Exchange instead. Normal, Event, Lucky Capsule, and Lucky Capsule G Tickets are listed as safe up to 999 each.",
+      linkLabel: "Watch ticket guide",
       linkUrl: "https://www.youtube.com/watch?v=UcvGa5310c8",
       keywords: ["ticket", "tickets", "rare", "platinum", "legend", "plat shards", "lucky capsule", "999", "99"],
     },
     {
       id: "faq-collab-unreleased",
-      category: "Units",
-      question: "Are Collab units safe, or do they count as unobtainable?",
+      question: "Are collab units safe, or do they count as unobtainable?",
       answer:
-        "The High-Risk warning applies to unobtainable or unreleased Cats (such as Cheetah Cats and Japanese-exclusive Cats in EN)—NOT collab units. Still avoid adding invalid or unreleased content.",
+        "The High-Risk rule applies to unobtainable or unreleased Cats such as Cheetah Cats and Japanese-exclusive Cats in EN, not collab units. Still avoid invalid or unreleased content.",
       keywords: ["collab", "collaboration", "unreleased", "unobtainable", "cheetah", "jp exclusive", "en", "units"],
     },
     {
       id: "faq-safe-caps",
-      category: "Limits",
       question: "What are the safe limits for XP, NP, Leadership, and materials?",
       answer:
-        "XP: 99,999,999 (MAX) • NP: 9,999 • Leadership: 9,999 • Catseyes: 999 • Ototo Corps Materials: 9,999 • Battle Items: 9,999 • Cat Fruits: 99 • Behemoth Stones: 99 • Talent Orb Chests (All Variants): 99 • Platinum Shards: 99 • GAMATOTO with 10 Legend Helpers & Unlocking True Forms/Talents are also listed as safe.",
-      linkLabel: "Watch Ban Limits 2027",
+        "XP: 99,999,999 (MAX). NP: 9,999. Leadership: 9,999. Catseyes: 999. Ototo Corps Materials: 9,999. Battle Items: 9,999. Cat Fruits: 99. Behemoth Stones: 99. Talent Orb Chests (All Variants): 99. Platinum Shards: 99. Unlocking True Forms/Talents and GAMATOTO with 10 Legend Helpers are also listed as safe.",
+      linkLabel: "Watch ban limits video",
       linkUrl: "https://www.youtube.com/watch?v=3m_10V4eUmI",
       keywords: ["xp", "np", "leadership", "catseyes", "ototo", "battle items", "cat fruits", "behemoth", "talent orb", "gamatoto", "true form", "talents"],
     },
     {
       id: "faq-backup-safety",
-      category: "Account Safety",
       question: "How do I protect my account before making changes?",
       answer:
-        "Always keep your original save backup, never overwrite your only backup, and keep a separate copy before modifications. Remember that modified saves always carry some risk and no limit is 100% ban-proof.",
+        "Always keep your original save backup, never overwrite your only backup, and keep a separate copy before modifications. Modified saves always carry some risk and no limit is 100% ban-proof.",
       keywords: ["backup", "save", "restore", "copy", "overwrite", "risk", "safe", "ban proof"],
     },
     {
       id: "faq-discord-channels",
-      category: "Discord",
       question: "Where do I find extra FAQs or purchase methods?",
       answer:
-        "Join the vfuvz Discord server, then check #FAQ for frequently asked questions and #purchases for purchase methods.",
-      linkLabel: "Join Discord Server",
+        "Join the Discord server, then check #FAQ for frequently asked questions and #purchases for purchase methods.",
+      linkLabel: "Open Discord",
       linkUrl: "https://discord.gg/hUTHXD7qBw",
       keywords: ["discord", "faq", "purchases", "purchase", "buy", "support", "help", "methods"],
     },
     {
       id: "faq-ban-proof",
-      category: "Warning",
       question: "Is following these limits 100% ban-proof?",
       answer:
-        "No. Risks may vary depending on game version, platform, and server-side checks. The save editor has nothing to do with these checks. Play smart, modify responsibly, and stay safe.",
+        "No. Risks vary depending on game version, platform, and server-side checks. The save editor has nothing to do with these checks.",
       keywords: ["ban proof", "100%", "safe", "version", "platform", "server", "check", "ponos", "editor"],
     },
   ],

@@ -1,46 +1,48 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="dark" />
-    <title>vfuvz — Resource Hub, Guides &amp; 2027 Ban Limits FAQ</title>
+    <title>vfuvz | Battle Cats &amp; PvZ Guides</title>
     <meta
       name="description"
-      content="Search up-to-date 2027 Battle Cats guides, view the Ban Limits & Safety sheet, watch 45k Cat Food summon videos, and join the vfuvz Discord for support."
+      content="Battle Cats and Plants vs. Zombies guides, 2027 ban limit reference, entertainment videos, and Discord support."
     />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="bg-glow" aria-hidden="true"></div>
-
     <header class="site-header">
       <div class="container header-inner">
-        <a href="#top" class="brand" id="brand-link">
-          <span class="brand-mark" aria-hidden="true">vf</span>
-          <span class="brand-text">
-            <strong id="brand-name">vfuvz</strong>
-            <small id="brand-tagline">Battle Cats &amp; PvZ Hub</small>
-          </span>
+        <a href="#top" class="brand">
+          <img
+            id="brand-icon"
+            class="brand-icon"
+            src="assets/momoco-icon.gif"
+            alt="vfuvz icon"
+            width="36"
+            height="36"
+          />
+          <span class="brand-name" id="brand-name">vfuvz</span>
         </a>
 
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#library">Guides &amp; Videos</a>
-          <a href="#ban-limits">Ban Limits 2027</a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#library">Guides</a>
+          <a href="#ban-limits">Ban Limits</a>
           <a href="#faq">FAQ</a>
-          <a href="#support">Discord</a>
+          <a href="#discord">Discord</a>
           <a
             id="nav-youtube"
             href="https://www.youtube.com/@vfuvz"
             target="_blank"
             rel="noopener noreferrer"
-            class="nav-pill"
           >
             YouTube
           </a>
@@ -49,175 +51,124 @@
     </header>
 
     <main id="top">
-      <!-- HERO + QUERY SEARCH -->
-      <section class="hero">
+      <!-- Intro + Search -->
+      <section class="intro">
         <div class="container">
-          <div class="eyebrow">
-            <span class="dot" aria-hidden="true"></span>
-            <span id="last-updated">Dec 27, 2026 • 2027 Edition</span>
-          </div>
+          <h1>vfuvz guides &amp; resources</h1>
+          <p class="intro-sub" id="hero-subtitle"></p>
 
-          <h1 id="hero-headline">Find the right guide in seconds.</h1>
-          <p class="hero-sub" id="hero-subheadline">
-            Search up-to-date Battle Cats guides, check the 2027 Ban Limits &amp; Safety sheet, browse entertainment videos, or jump into Discord for support.
-          </p>
-
-          <form class="search-shell" id="search-form" role="search" aria-label="Search guides, videos, and FAQs">
-            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="11" cy="11" r="7" />
-              <line x1="20" y1="20" x2="16.2" y2="16.2" />
-            </svg>
+          <form class="search-row" id="search-form" role="search">
             <input
               type="search"
               id="search-input"
-              placeholder='Search "ban limits", "catfood", "tickets", "seed tracking", "45k"...'
+              placeholder="Search guides, items, PvZ, 45k, tickets..."
               autocomplete="off"
-              aria-label="Search guides, videos, and FAQs"
+              aria-label="Search guides and FAQ"
             />
-            <button type="button" id="clear-search" class="clear-btn" aria-label="Clear search" hidden>
-              Clear
-            </button>
-            <kbd class="shortcut-hint" aria-hidden="true">/</kbd>
+            <button type="button" id="clear-search" class="btn-clear" hidden>Clear</button>
           </form>
 
-          <div class="quick-queries" id="quick-queries" aria-label="Popular searches"></div>
-
-          <div class="hero-actions">
-            <a id="hero-discord-btn" href="https://discord.gg/hUTHXD7qBw" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path
-                  d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"
-                />
-              </svg>
-              Join Discord Support
-            </a>
-            <a href="#ban-limits" class="btn btn-secondary">View Ban Limits 2027</a>
-          </div>
+          <div class="quick-links" id="quick-queries" aria-label="Common searches"></div>
         </div>
       </section>
 
-      <!-- GUIDES & ENTERTAINMENT TABS -->
+      <!-- Tabs: Battle Cats Guides / PvZ Guides / Entertainment -->
       <section class="section" id="library">
         <div class="container">
-          <div class="tabs-row">
-            <div class="main-tabs" role="tablist" aria-label="Content sections">
-              <button type="button" class="main-tab active" role="tab" aria-selected="true" data-tab="guides" id="tab-guides">
-                Guides <span class="tab-count" id="guides-count">4</span>
-              </button>
-              <button type="button" class="main-tab" role="tab" aria-selected="false" data-tab="entertainment" id="tab-entertainment">
-                Entertainment <span class="tab-count" id="entertainment-count">2</span>
-              </button>
-            </div>
-
-            <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter guides by topic"></div>
-          </div>
-
-          <div class="section-subhead">
-            <p id="library-meta" class="section-meta">Showing all up-to-date guides</p>
-            <div class="share-query-inline" id="share-query-bar" hidden>
-              <span id="share-query-text"></span>
-              <button type="button" id="copy-query-link" class="link-btn">Copy direct link</button>
+          <div class="tabs-bar">
+            <div class="tabs" id="tabs" role="tablist" aria-label="Categories"></div>
+            <div class="share-wrap" id="share-bar" hidden>
+              <button type="button" id="copy-link" class="text-btn">Copy link to this view</button>
             </div>
           </div>
 
-          <div class="video-grid" id="video-grid" aria-live="polite"></div>
+          <p class="results-meta" id="results-meta"></p>
+          <div class="card-grid" id="card-grid" aria-live="polite"></div>
         </div>
       </section>
 
-      <!-- BAN LIMITS & SAFETY SHEET (2027) -->
-      <section class="section section-alt" id="ban-limits">
+      <!-- Ban Limits & Safety Guide (2027) -->
+      <section class="section" id="ban-limits">
         <div class="container">
-          <div class="sheet-header">
+          <div class="section-head">
             <div>
-              <span class="badge badge-danger-soft">Official 2027 Reference</span>
-              <h2 id="sheet-title">The Battle Cats — Ban Limits &amp; Safety Guide (2027)</h2>
-              <p id="sheet-subtitle" class="section-meta">Important: Check these limits before modifying your save file!</p>
+              <h2>The Battle Cats Ban Limits &amp; Safety Guide (2027)</h2>
+              <p class="section-sub">Check these limits before modifying your save file.</p>
             </div>
-            <a href="https://www.youtube.com/watch?v=3m_10V4eUmI" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              Watch Full Video →
+            <a
+              href="https://www.youtube.com/watch?v=3m_10V4eUmI"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              Watch video
             </a>
           </div>
 
-          <div class="sheet-grid">
-            <!-- HIGH RISK -->
-            <article class="sheet-card card-risk">
-              <div class="sheet-card-head">
-                <span class="status-dot dot-red" aria-hidden="true"></span>
-                <h3>HIGH-RISK — AVOID</h3>
+          <div class="limits-layout">
+            <div class="limits-col">
+              <div class="panel panel-risk">
+                <h3 class="panel-title risk-text">High-risk (avoid)</h3>
+                <ul class="plain-list risk-list" id="high-risk-list"></ul>
               </div>
-              <ul class="risk-list" id="high-risk-list"></ul>
-            </article>
 
-            <!-- SAFE LIMITS -->
-            <article class="sheet-card card-safe">
-              <div class="sheet-card-head">
-                <span class="status-dot dot-green" aria-hidden="true"></span>
-                <h3>SAFE LIMITS</h3>
+              <div class="panel">
+                <h3 class="panel-title">Account safety</h3>
+                <ul class="plain-list safety-list" id="account-safety-list"></ul>
               </div>
-              <div class="safe-table" id="safe-limits-list"></div>
-            </article>
-          </div>
 
-          <!-- ACCOUNT SAFETY + FINAL WARNING -->
-          <div class="sheet-bottom-grid">
-            <article class="sheet-card card-shield">
-              <div class="sheet-card-head">
-                <span class="shield-icon" aria-hidden="true">🛡️</span>
-                <h3>ACCOUNT SAFETY</h3>
+              <div class="panel panel-warn">
+                <h3 class="panel-title warn-text">Final warning</h3>
+                <p id="final-warning" class="warn-copy"></p>
+                <p id="motto-line" class="motto-line"></p>
               </div>
-              <ul class="safety-list" id="account-safety-list"></ul>
-            </article>
+            </div>
 
-            <article class="sheet-card card-warning">
-              <div class="sheet-card-head">
-                <span class="shield-icon" aria-hidden="true">⚠️</span>
-                <h3>FINAL WARNING</h3>
-              </div>
-              <p id="final-warning-text" class="warning-copy"></p>
-              <div class="motto-row" id="motto-row"></div>
-            </article>
+            <div class="panel panel-safe">
+              <h3 class="panel-title safe-text">Safe limits</h3>
+              <dl class="safe-dl" id="safe-limits-list"></dl>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- SEARCHABLE FAQ ACCORDION -->
+      <!-- FAQ -->
       <section class="section" id="faq">
         <div class="container">
           <div class="section-head">
             <div>
-              <h2>Quick FAQ</h2>
-              <p id="faq-meta" class="section-meta">Searchable answers synced with the 2027 guide</p>
+              <h2>FAQ</h2>
+              <p class="section-sub" id="faq-meta">Answers based on the 2027 guide.</p>
             </div>
-            <button type="button" id="toggle-all-faq" class="btn btn-ghost">Expand all</button>
+            <button type="button" id="toggle-faq" class="text-btn">Expand all</button>
           </div>
 
           <div class="faq-list" id="faq-list" aria-live="polite"></div>
         </div>
       </section>
 
-      <!-- DEDICATED DISCORD SUPPORT -->
-      <section class="section section-alt" id="support">
+      <!-- Discord -->
+      <section class="section" id="discord">
         <div class="container">
-          <div class="discord-card">
-            <div class="discord-copy">
-              <span class="badge badge-fresh">Dedicated Support</span>
-              <h2>Join the vfuvz Discord Server</h2>
-              <p id="discord-note">
-                Dedicated support, troubleshooting, and community resources.
+          <div class="discord-box">
+            <div>
+              <h2>Discord support</h2>
+              <p class="section-sub">
+                For dedicated help, join the server and check <strong>#FAQ</strong> or <strong>#purchases</strong>.
               </p>
-              <div class="channel-cards" id="discord-channels"></div>
+              <div class="channel-row" id="discord-channels"></div>
             </div>
-            <div class="discord-action">
+            <div class="discord-cta-col">
               <a
-                id="support-discord-btn"
+                id="discord-btn"
                 href="https://discord.gg/hUTHXD7qBw"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-primary btn-lg"
+                class="btn btn-discord"
               >
-                Open Discord Server
+                Join Discord
               </a>
-              <span class="micro-note">discord.gg/hUTHXD7qBw</span>
+              <span class="invite-code" id="discord-label">discord.gg/hUTHXD7qBw</span>
             </div>
           </div>
         </div>
@@ -226,11 +177,11 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>© <span id="footer-year">2026</span> <strong id="footer-brand">vfuvz</strong> — Community Resource Hub</p>
+        <span>vfuvz &middot; Updated <span id="last-updated">Dec 27, 2026</span></span>
         <div class="footer-links">
           <a id="footer-youtube" href="https://www.youtube.com/@vfuvz" target="_blank" rel="noopener noreferrer">YouTube</a>
           <a id="footer-discord" href="https://discord.gg/hUTHXD7qBw" target="_blank" rel="noopener noreferrer">Discord</a>
-          <a href="#top">Back to top</a>
+          <a href="#top">Top</a>
         </div>
       </div>
     </footer>
