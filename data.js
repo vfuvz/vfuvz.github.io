@@ -1,4 +1,4 @@
-// vfuvz site data. Edit this file to add videos, update links, or adjust FAQ items.
+// vfuvz site data. Edit this file to add videos, playlists, or FAQ items.
 
 window.HUB_DATA = {
   site: {
@@ -28,9 +28,52 @@ window.HUB_DATA = {
   ],
 
   tabs: [
-    { id: "battle-cats", label: "Battle Cats Guides", isGuide: true },
-    { id: "pvz", label: "PvZ Guides", isGuide: true },
-    { id: "entertainment", label: "Entertainment", isGuide: false },
+    { id: "battle-cats", label: "Battle Cats Guides", type: "videos" },
+    { id: "pvz", label: "PvZ Guides", type: "videos" },
+    { id: "entertainment", label: "Entertainment", type: "videos" },
+    { id: "links", label: "Important Links", type: "links" },
+  ],
+
+  importantLinksNote:
+    "Files for PvZ videos can be found in their respective video descriptions or on the Discord server.",
+
+  importantLinks: [
+    {
+      id: "pl-battle-cats",
+      category: "YouTube Playlist",
+      title: "The Battle Cats Hack Tutorials (iOS/Android/PC)",
+      description: "Full playlist of Battle Cats tutorial videos across iOS, Android, and PC.",
+      url: "https://www.youtube.com/playlist?list=PL7SH0ayYC3UJ9RjGcbx2v1SYZIsbMIeBF",
+      cta: "Open playlist",
+      keywords: ["battle cats", "playlist", "tutorials", "hack", "guides", "ios", "android", "pc"],
+    },
+    {
+      id: "pl-pvz2",
+      category: "YouTube Playlist",
+      title: "Plants vs Zombies 2 Hack Tutorials (iOS/Android/PC)",
+      description: "All PvZ 2 tutorial videos. Required files are linked in each video description or on Discord.",
+      url: "https://www.youtube.com/playlist?list=PL7SH0ayYC3UL3k_gJUOZqwkLVJ-ZoaWRd",
+      cta: "Open playlist",
+      keywords: ["pvz", "pvz2", "pvz 2", "plants vs zombies 2", "playlist", "tutorials", "files"],
+    },
+    {
+      id: "pl-pvzh",
+      category: "YouTube Playlist",
+      title: "Plants vs Zombies Heroes Hack Tutorials (iOS/Android/PC)",
+      description: "All PvZ Heroes tutorial videos. Required files are linked in each video description or on Discord.",
+      url: "https://www.youtube.com/playlist?list=PL7SH0ayYC3UIAulKxFEgZvRNcFBpV2gYj",
+      cta: "Open playlist",
+      keywords: ["pvz", "pvz heroes", "pvzh", "plants vs zombies heroes", "playlist", "tutorials", "files"],
+    },
+    {
+      id: "link-discord",
+      category: "Community & Support",
+      title: "vfuvz Discord Server (discord.gg/hUTHXD7qBw)",
+      description: "Check #FAQ for frequently asked questions, #purchases for purchase methods, and PvZ files.",
+      url: "https://discord.gg/hUTHXD7qBw",
+      cta: "Join Discord",
+      keywords: ["discord", "support", "faq", "purchases", "help", "files", "pvz", "battle cats"],
+    },
   ],
 
   items: [
@@ -159,7 +202,7 @@ window.HUB_DATA = {
       date: "Mar 8, 2026",
       platforms: "Android, PC",
       upToDate: true,
-      summary: "PvZ 2 guide covering plants, gems, coins, and mastery.",
+      summary: "PvZ 2 guide covering plants, gems, coins, and mastery. Files are in the description or on Discord.",
       url: "https://www.youtube.com/watch?v=jGi6y8jG2lQ",
       keywords: [
         "pvz",
@@ -186,7 +229,7 @@ window.HUB_DATA = {
       date: "May 17, 2026",
       platforms: "iOS, Android, PC",
       upToDate: true,
-      summary: "PvZ Heroes guide for unlocking cards across iOS, Android, and PC.",
+      summary: "PvZ Heroes guide for unlocking cards across iOS, Android, and PC. Files are in the description or on Discord.",
       url: "https://www.youtube.com/watch?v=4EVHmGWE-tI",
       keywords: [
         "pvz",
@@ -210,7 +253,7 @@ window.HUB_DATA = {
       date: "Apr 26, 2026",
       platforms: "iOS, Android, PC",
       upToDate: true,
-      summary: "PvZ Heroes guide for unlocking all heroes across iOS, Android, and PC.",
+      summary: "PvZ Heroes guide for unlocking all heroes across iOS, Android, and PC. Files are in the description or on Discord.",
       url: "https://www.youtube.com/watch?v=KTsgH_MXPco",
       keywords: [
         "pvz",
@@ -253,6 +296,7 @@ window.HUB_DATA = {
         "opening",
         "entertainment",
         "uber",
+        "battle cats",
       ],
     },
     {
@@ -279,6 +323,27 @@ window.HUB_DATA = {
         "gacha",
         "opening",
         "entertainment",
+        "battle cats",
+      ],
+    },
+    {
+      id: "bc-dream-team",
+      tab: "entertainment",
+      videoId: "-5acn08Ixgg",
+      title: "I Built My Dream Battle Cats Team!",
+      date: "Oct 18, 2026",
+      platforms: "",
+      upToDate: false,
+      summary: "Putting together and testing a dream Battle Cats lineup.",
+      url: "https://www.youtube.com/watch?v=-5acn08Ixgg",
+      keywords: [
+        "dream team",
+        "team",
+        "lineup",
+        "loadout",
+        "battle cats",
+        "entertainment",
+        "showcase",
       ],
     },
   ],
@@ -352,6 +417,15 @@ window.HUB_DATA = {
       linkLabel: "Watch ban limits video",
       linkUrl: "https://www.youtube.com/watch?v=3m_10V4eUmI",
       keywords: ["xp", "np", "leadership", "catseyes", "ototo", "battle items", "cat fruits", "behemoth", "talent orb", "gamatoto", "true form", "talents"],
+    },
+    {
+      id: "faq-pvz-files",
+      question: "Where can I find the files for PvZ videos?",
+      answer:
+        "Files for PvZ 2 and PvZ Heroes videos can be found in their respective YouTube video descriptions or on the Discord server.",
+      linkLabel: "Open Discord",
+      linkUrl: "https://discord.gg/hUTHXD7qBw",
+      keywords: ["pvz", "pvz2", "pvz 2", "pvz heroes", "files", "download", "link", "description"],
     },
     {
       id: "faq-backup-safety",

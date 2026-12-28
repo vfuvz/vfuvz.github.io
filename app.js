@@ -75,25 +75,50 @@
     });
   }
 
-  function tokenize(text) {
-    return text
+  function escapeRegex(str) {
+    return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  // Normalize text so "pvz2" and "pvz 2" match strictly without matching "2" inside "2027"
+  function normalizeForSearch(text) {
+    return String(text || "")
       .toLowerCase()
+      .replace(/,/g, "")
+      .replace(/\bpvz\s*2\b/g, "pvz2")
+      .replace(/\bpvz\s*h\b/g, "pvzh")
+      .replace(/\bcat\s+food\b/g, "catfood")
+      .replace(/\b45000\b/g, "45k")
       .replace(/[^a-z0-9\s]/g, " ")
-      .split(/\s+/)
-      .filter(Boolean);
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function hasWord(hay, token) {
+    if (!hay || !token) return false;
+    const re = new RegExp(`\\b${escapeRegex(token)}\\b`);
+    return re.test(hay);
   }
 
   function scoreItem(query, fields) {
     if (!query) return 1;
-    const q = query.toLowerCase().trim();
-    const tokens = tokenize(q);
+    const normQ = normalizeForSearch(query);
+    if (!normQ) return 1;
+
+    const tokens = normQ.split(" ").filter(Boolean);
+    const fullText = fields.map(([t]) => normalizeForSearch(t)).join(" ");
+
+    // Strict word-boundary check: ALL query tokens must exist as whole words in the item
+    // This guarantees "pvz 2" / "pvz2" / "pvz" never flags Battle Cats videos.
+    const allMatch = tokens.every((tok) => hasWord(fullText, tok));
+    if (!allMatch) return 0;
+
     let score = 0;
-    for (const [text, weight] of fields) {
-      const hay = (text || "").toLowerCase();
+    for (const [raw, weight] of fields) {
+      const hay = normalizeForSearch(raw);
       if (!hay) continue;
-      if (hay.includes(q)) score += weight * 3;
-      for (const t of tokens) {
-        if (hay.includes(t)) score += weight;
+      if (hasWord(hay, normQ)) score += weight * 4;
+      for (const tok of tokens) {
+        if (hasWord(hay, tok)) score += weight;
       }
     }
     return score;
@@ -112,6 +137,22 @@
   }
 
   function getMatchesByTab(tabId) {
+    const tabObj = data.tabs.find((t) => t.id === tabId);
+    if (tabObj && tabObj.type === "links") {
+      return data.importantLinks
+        .map((link) => ({
+          item: link,
+          score: scoreItem(state.query, [
+            [link.title, 4],
+            [(link.keywords || []).join(" "), 3],
+            [link.category, 2],
+            [link.description, 1],
+          ]),
+        }))
+        .filter((x) => x.score > 0)
+        .sort((a, b) => (state.query ? b.score - a.score : 0));
+    }
+
     return data.items
       .filter((item) => item.tab === tabId)
       .map((item) => ({
@@ -136,6 +177,32 @@
       .join("");
   }
 
+  function renderLinksTab(matches) {
+    const noteHtml = `<div class="links-note">${esc(data.importantLinksNote)}</div>`;
+    if (matches.length === 0) {
+      gridEl.className = "links-stack";
+      gridEl.innerHTML = `${noteHtml}<div class="empty-state"><p>No links matched "${esc(state.query)}".</p></div>`;
+      return;
+    }
+
+    gridEl.className = "links-stack";
+    gridEl.innerHTML =
+      noteHtml +
+      matches
+        .map(
+          ({ item }) => `
+        <a class="link-row" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">
+          <div class="link-row-main">
+            <span class="link-cat">${esc(item.category)}</span>
+            <h3>${esc(item.title)}</h3>
+            <p>${esc(item.description)}</p>
+          </div>
+          <span class="link-cta">${esc(item.cta)}</span>
+        </a>`
+        )
+        .join("");
+  }
+
   function renderTabsAndGrid() {
     const counts = {};
     data.tabs.forEach((t) => {
@@ -152,11 +219,19 @@
     const activeTabObj = data.tabs.find((t) => t.id === state.tab);
     const matches = counts[state.tab];
 
+    const noun = activeTabObj.type === "links" ? (matches.length === 1 ? "link" : "links") : matches.length === 1 ? "video" : "videos";
     metaEl.textContent = state.query
       ? `${matches.length} result${matches.length === 1 ? "" : "s"} in ${activeTabObj.label} for "${state.query}"`
-      : `${matches.length} ${matches.length === 1 ? "video" : "videos"} in ${activeTabObj.label}`;
+      : `${matches.length} ${noun} in ${activeTabObj.label}`;
 
     shareBarEl.hidden = !state.query && state.tab === validTabIds[0];
+
+    if (activeTabObj.type === "links") {
+      renderLinksTab(matches);
+      return;
+    }
+
+    gridEl.className = "card-grid";
 
     if (matches.length === 0) {
       const otherWithHits = data.tabs.filter((t) => t.id !== state.tab && counts[t.id].length > 0);
