@@ -37,6 +37,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
   background: var(--bg);
@@ -383,6 +387,7 @@ a {
 /* Sections */
 .section {
   padding: 3.35rem 0;
+  scroll-margin-top: 76px;
 }
 
 .section-alt {
