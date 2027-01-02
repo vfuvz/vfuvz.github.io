@@ -7,7 +7,7 @@ Minimal dark-mode resource hub for vfuvz (The Battle Cats and Plants vs. Zombies
 - Discord: https://discord.gg/hUTHXD7qBw (`#FAQ` and `#purchases`)
 
 ## Tabs
-- Battle Cats Guides (Ban Limits 2027, Seed Tracking 2027, Catfood, Cat Tickets)
+- Battle Cats Guides (Save Backup & Account Recovery 2027, Ban Limits 2027, Seed Tracking 2027, Catfood, Cat Tickets)
 - PvZ Guides (PvZ 2 2026, PvZ Heroes All Cards 2026, PvZ Heroes All Heroes 2026)
 - Entertainment (both 45,000 Cat Food videos and Dream Battle Cats Team)
 - Important Links (Battle Cats, PvZ 2, and PvZ Heroes playlists, Discord server, PvZ file reminder)

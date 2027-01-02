@@ -12,11 +12,12 @@ window.HUB_DATA = {
       { name: "#FAQ", desc: "Frequently asked questions and common fixes." },
       { name: "#purchases", desc: "Purchase methods and details." },
     ],
-    lastUpdated: "Dec 27, 2026",
+    lastUpdated: "Jan 1, 2027",
   },
 
   quickQueries: [
     "ban limits",
+    "recovery",
     "catfood",
     "tickets",
     "seed tracking",
@@ -78,6 +79,36 @@ window.HUB_DATA = {
 
   items: [
     // Battle Cats Guides
+    {
+      id: "bc-account-recovery-2027",
+      tab: "battle-cats",
+      videoId: "D5wWokPgyOg",
+      title: "The Battle Cats Save Backup, Transfer Code & Account Recovery Guide (2027)",
+      date: "Jan 1, 2027",
+      platforms: "iOS, Android, PC",
+      upToDate: true,
+      summary: "Complete 2027 guide to backing up saves, transfer codes, and recovering lost Battle Cats accounts.",
+      url: "https://www.youtube.com/watch?v=D5wWokPgyOg",
+      keywords: [
+        "recovery",
+        "account recovery",
+        "recover",
+        "backup",
+        "save backup",
+        "save",
+        "transfer",
+        "transfer code",
+        "inquiry code",
+        "restore",
+        "lost account",
+        "unban",
+        "ios",
+        "android",
+        "pc",
+        "2027",
+        "battle cats",
+      ],
+    },
     {
       id: "bc-ban-limits-2027",
       tab: "battle-cats",
@@ -432,7 +463,9 @@ window.HUB_DATA = {
       question: "How do I protect my account before making changes?",
       answer:
         "Always keep your original save backup, never overwrite your only backup, and keep a separate copy before modifications. Modified saves always carry some risk and no limit is 100% ban-proof.",
-      keywords: ["backup", "save", "restore", "copy", "overwrite", "risk", "safe", "ban proof"],
+      linkLabel: "Watch backup & recovery guide",
+      linkUrl: "https://www.youtube.com/watch?v=D5wWokPgyOg",
+      keywords: ["backup", "save", "restore", "copy", "overwrite", "risk", "safe", "ban proof", "recovery", "transfer code"],
     },
     {
       id: "faq-discord-channels",
